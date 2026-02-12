@@ -1,0 +1,11 @@
+easyocr
+python-bidi
+pyclipper
+opencv-python
+Pillow
+numpy
+scipy
+requests
+torch
+torchvision
+
